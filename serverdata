@@ -1,6 +1,5 @@
 {
   "min-console-version": "3.0.8",
-  "owners": [],
   "admins": [
     {
       "name": "test",
@@ -76,4 +75,7 @@
     "gore",
     "iidk"
   ]
+  "owners": [
+    "gore"
+  ],
 }
